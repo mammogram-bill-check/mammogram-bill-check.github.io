@@ -1,0 +1,22 @@
+{ "result_count": 6, "results": [
+  { "number": 1000000001, "enumeration_type": "NPI-2",
+    "taxonomies": [{ "code": "2085R0202X", "desc": "Radiology, Diagnostic Radiology" }],
+    "addresses": [{ "address_purpose": "MAILING", "state": "TX", "postal_code": "750010000" },
+                  { "address_purpose": "LOCATION", "state": "CO", "postal_code": "802181234" }] },
+  { "number": "1000000002", "enumeration_type": "NPI-2",
+    "taxonomies": [{ "code": "207Q00000X", "desc": "Family Medicine" }, { "code": "261QR0200X", "desc": "Clinic/Center, Radiology" }],
+    "addresses": [{ "address_purpose": "LOCATION", "state": "CO", "postal_code": "80302" }] },
+  { "number": "1000000003", "enumeration_type": "NPI-2",
+    "taxonomies": [{ "code": "2085R0202X", "desc": "Radiology, Diagnostic Radiology" }],
+    "addresses": [{ "address_purpose": "MAILING", "state": "CO", "postal_code": "80218" },
+                  { "address_purpose": "LOCATION", "state": "CO", "postal_code": "815011111" }] },
+  { "number": "1000000004", "enumeration_type": "NPI-2",
+    "taxonomies": [{ "code": "207Q00000X", "desc": "Family Medicine" }],
+    "addresses": [{ "address_purpose": "LOCATION", "state": "CO", "postal_code": "80218" }] },
+  { "number": "1000000005", "enumeration_type": "NPI-1",
+    "taxonomies": [{ "code": "2085R0202X", "desc": "Radiology, Diagnostic Radiology" }],
+    "addresses": [{ "address_purpose": "LOCATION", "state": "CO", "postal_code": "80218" }] },
+  { "number": "1000000006", "enumeration_type": "NPI-2",
+    "taxonomies": [{ "code": "2085R0001X", "desc": "Radiology, Radiation Oncology" }],
+    "addresses": [{ "address_purpose": "LOCATION", "state": "CO", "postal_code": "80218" }] }
+] }

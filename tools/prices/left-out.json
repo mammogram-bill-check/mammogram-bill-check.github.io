@@ -1,0 +1,887 @@
+{
+  "leftOut": [
+    {
+      "insurer": "anthem",
+      "place": "touchstone-wheat-ridge",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "anthem",
+      "place": "adventhealth-porter",
+      "scan": "screening",
+      "reason": "absent",
+      "detail": "No price for code 77067 was found for this place."
+    },
+    {
+      "insurer": "anthem",
+      "place": "adventhealth-porter",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "anthem",
+      "place": "adventhealth-porter",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "anthem",
+      "place": "uchealth-anschutz",
+      "scan": "screening",
+      "reason": "several unexplained rates",
+      "detail": "The hospital’s file gives several rates for code 77067 under one plan (76.09, 202.7) and does not say what each is for."
+    },
+    {
+      "insurer": "anthem",
+      "place": "uchealth-anschutz",
+      "scan": "diagnostic",
+      "reason": "several unexplained rates",
+      "detail": "The hospital’s file gives several rates for code 77066 under one plan (98.77, 245.01) and does not say what each is for."
+    },
+    {
+      "insurer": "anthem",
+      "place": "uchealth-anschutz",
+      "scan": "ultrasound",
+      "reason": "several unexplained rates",
+      "detail": "The hospital’s file gives several rates for code 77067 under one plan (76.09, 202.7) and does not say what each is for, so its other rates for that plan are in doubt too."
+    },
+    {
+      "insurer": "anthem",
+      "place": "denver-health",
+      "scan": "screening",
+      "reason": "above list price",
+      "detail": "Code 77067: the rate 1649.74 is above the hospital’s list price 164.56."
+    },
+    {
+      "insurer": "anthem",
+      "place": "denver-health",
+      "scan": "diagnostic",
+      "reason": "above list price",
+      "detail": "Code 77066: the rate 1989.47 is above the hospital’s list price 204.19."
+    },
+    {
+      "insurer": "anthem",
+      "place": "denver-health",
+      "scan": "ultrasound",
+      "reason": "above list price",
+      "detail": "Code 76642: the rate 339 is above the hospital’s list price 221.16."
+    },
+    {
+      "insurer": "anthem",
+      "place": "good-samaritan",
+      "scan": "screening",
+      "reason": "absent",
+      "detail": "No price for code 77067 was found for this place."
+    },
+    {
+      "insurer": "anthem",
+      "place": "good-samaritan",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "anthem",
+      "place": "good-samaritan",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "anthem",
+      "place": "st-anthony-north",
+      "scan": "screening",
+      "reason": "absent",
+      "detail": "No price for code 77067 was found for this place."
+    },
+    {
+      "insurer": "anthem",
+      "place": "st-anthony-north",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "anthem",
+      "place": "st-anthony-north",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "anthem",
+      "place": "boulder-community-foothills",
+      "scan": "screening",
+      "reason": "absent",
+      "detail": "No price for code 77067 was found for this place."
+    },
+    {
+      "insurer": "anthem",
+      "place": "boulder-community-foothills",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "anthem",
+      "place": "boulder-community-foothills",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "cigna",
+      "place": "touchstone-wheat-ridge",
+      "scan": "screening",
+      "reason": "hospital-style rate not confirmed as all-in",
+      "detail": "Code 77067: the file gives a hospital-style rate with no matching scan and reading parts."
+    },
+    {
+      "insurer": "cigna",
+      "place": "touchstone-wheat-ridge",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "cigna",
+      "place": "touchstone-wheat-ridge",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "cigna",
+      "place": "adventhealth-porter",
+      "scan": "screening",
+      "reason": "add-on not below the scan",
+      "detail": "The 3D add-on, code 77063 (243), is not cheaper than the scan, code 77067 (206), so it may be a full price and not an extra to add."
+    },
+    {
+      "insurer": "cigna",
+      "place": "adventhealth-porter",
+      "scan": "diagnostic",
+      "reason": "The file gives this hospital the same flat rate for a diagnostic mammogram as for a screening one, so it may not be the real price of the longer scan.",
+      "detail": "77066 = 206.00, the same as 77067 (provider group 100010868). There is no G0279 rate."
+    },
+    {
+      "insurer": "cigna",
+      "place": "adventhealth-porter",
+      "scan": "ultrasound",
+      "reason": "The file gives this rate to unrelated scans too, and gives ultrasound a rate about twice as high under another billing code, so it may be half the real price.",
+      "detail": "76642 = 124.00, the same as a brain MRI and a head CT. Revenue code 0402, for ultrasound, has 255.00."
+    },
+    {
+      "insurer": "cigna",
+      "place": "uchealth-anschutz",
+      "scan": "screening",
+      "reason": "percent",
+      "detail": "The hospital’s own file gives a percentage of charges, not a dollar price."
+    },
+    {
+      "insurer": "cigna",
+      "place": "uchealth-anschutz",
+      "scan": "diagnostic",
+      "reason": "percent",
+      "detail": "The hospital’s own file gives a percentage of charges, not a dollar price."
+    },
+    {
+      "insurer": "cigna",
+      "place": "uchealth-anschutz",
+      "scan": "ultrasound",
+      "reason": "percent",
+      "detail": "The hospital’s own file gives a percentage of charges, not a dollar price."
+    },
+    {
+      "insurer": "cigna",
+      "place": "denver-health",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "cigna",
+      "place": "good-samaritan",
+      "scan": "screening",
+      "reason": "absent",
+      "detail": "No price for code 77067 was found for this place."
+    },
+    {
+      "insurer": "cigna",
+      "place": "good-samaritan",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "cigna",
+      "place": "good-samaritan",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "cigna",
+      "place": "st-anthony-north",
+      "scan": "screening",
+      "reason": "The file gives this hospital one flat rate for a screening and a diagnostic mammogram, so it may not be the real price of either.",
+      "detail": "77067 = 213.00, the same as 77066. There is no 77063 rate."
+    },
+    {
+      "insurer": "cigna",
+      "place": "st-anthony-north",
+      "scan": "diagnostic",
+      "reason": "The file gives this hospital one flat rate for a screening and a diagnostic mammogram, so it may not be the real price of either.",
+      "detail": "77066 = 213.00, the same as 77067. There is no G0279 rate."
+    },
+    {
+      "insurer": "cigna",
+      "place": "st-anthony-north",
+      "scan": "ultrasound",
+      "reason": "The file gives this rate to unrelated scans too, and gives ultrasound a rate about twice as high under another billing code, so it may be half the real price.",
+      "detail": "76642 = 127.00, the same as a brain MRI and a head CT. Revenue code 0402, for ultrasound, has 265.00."
+    },
+    {
+      "insurer": "cigna",
+      "place": "boulder-community-foothills",
+      "scan": "screening",
+      "reason": "absent",
+      "detail": "No price for code 77067 was found for this place."
+    },
+    {
+      "insurer": "cigna",
+      "place": "boulder-community-foothills",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "cigna",
+      "place": "boulder-community-foothills",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "aetna",
+      "place": "health-images-diamond-hill",
+      "scan": "screening",
+      "reason": "add-on not below the scan",
+      "detail": "The 3D add-on, code 77063 (289), is not cheaper than the scan, code 77067 (289), so it may be a full price and not an extra to add."
+    },
+    {
+      "insurer": "aetna",
+      "place": "health-images-diamond-hill",
+      "scan": "diagnostic",
+      "reason": "add-on not below the scan",
+      "detail": "The 3D add-on, code G0279 (289), is not cheaper than the scan, code 77066 (289), so it may be a full price and not an extra to add."
+    },
+    {
+      "insurer": "aetna",
+      "place": "health-images-south-potomac",
+      "scan": "screening",
+      "reason": "add-on not below the scan",
+      "detail": "The 3D add-on, code 77063 (289), is not cheaper than the scan, code 77067 (289), so it may be a full price and not an extra to add."
+    },
+    {
+      "insurer": "aetna",
+      "place": "health-images-south-potomac",
+      "scan": "diagnostic",
+      "reason": "add-on not below the scan",
+      "detail": "The 3D add-on, code G0279 (289), is not cheaper than the scan, code 77066 (289), so it may be a full price and not an extra to add."
+    },
+    {
+      "insurer": "aetna",
+      "place": "health-images-denver-tech-center",
+      "scan": "screening",
+      "reason": "add-on not below the scan",
+      "detail": "The 3D add-on, code 77063 (289), is not cheaper than the scan, code 77067 (289), so it may be a full price and not an extra to add."
+    },
+    {
+      "insurer": "aetna",
+      "place": "health-images-denver-tech-center",
+      "scan": "diagnostic",
+      "reason": "add-on not below the scan",
+      "detail": "The 3D add-on, code G0279 (289), is not cheaper than the scan, code 77066 (289), so it may be a full price and not an extra to add."
+    },
+    {
+      "insurer": "aetna",
+      "place": "health-images-northfield",
+      "scan": "screening",
+      "reason": "add-on not below the scan",
+      "detail": "The 3D add-on, code 77063 (289), is not cheaper than the scan, code 77067 (289), so it may be a full price and not an extra to add."
+    },
+    {
+      "insurer": "aetna",
+      "place": "health-images-northfield",
+      "scan": "diagnostic",
+      "reason": "add-on not below the scan",
+      "detail": "The 3D add-on, code G0279 (289), is not cheaper than the scan, code 77066 (289), so it may be a full price and not an extra to add."
+    },
+    {
+      "insurer": "aetna",
+      "place": "womens-imaging-lakewood",
+      "scan": "screening",
+      "reason": "add-on not below the scan",
+      "detail": "The 3D add-on, code 77063 (289), is not cheaper than the scan, code 77067 (289), so it may be a full price and not an extra to add."
+    },
+    {
+      "insurer": "aetna",
+      "place": "womens-imaging-lakewood",
+      "scan": "diagnostic",
+      "reason": "add-on not below the scan",
+      "detail": "The 3D add-on, code G0279 (289), is not cheaper than the scan, code 77066 (289), so it may be a full price and not an extra to add."
+    },
+    {
+      "insurer": "aetna",
+      "place": "touchstone-wheat-ridge",
+      "scan": "screening",
+      "reason": "The file gives this place two full sets of rates and nothing to tell them apart.",
+      "detail": "77067 = 151.53 and 399.24; 77063 = 61.21 and 160.68 (provider group 1873085)."
+    },
+    {
+      "insurer": "aetna",
+      "place": "touchstone-wheat-ridge",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "aetna",
+      "place": "touchstone-wheat-ridge",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "aetna",
+      "place": "adventhealth-porter",
+      "scan": "screening",
+      "reason": "add-on not below the scan",
+      "detail": "The 3D add-on, code 77063 (201), is not cheaper than the scan, code 77067 (201), so it may be a full price and not an extra to add."
+    },
+    {
+      "insurer": "aetna",
+      "place": "adventhealth-porter",
+      "scan": "diagnostic",
+      "reason": "The file gives this hospital the same flat rate for every kind of mammogram and for the 3D add-on, and does not list a 3D add-on for this scan, so calling the price “without 3D” would suggest an extra charge that is not known.",
+      "detail": "77066 = 201.00, the same as 77067 and 77063 (provider group 1597060). There is no G0279 rate."
+    },
+    {
+      "insurer": "aetna",
+      "place": "adventhealth-porter",
+      "scan": "ultrasound",
+      "reason": "percent",
+      "detail": "The contract pays a percentage of charges, not a dollar price."
+    },
+    {
+      "insurer": "aetna",
+      "place": "uchealth-anschutz",
+      "scan": "screening",
+      "reason": "all-in rate, not a facility fee",
+      "detail": "Code 77067: the rate 136.15 equals the scan part plus the reading part, so it is not the hospital’s own charge."
+    },
+    {
+      "insurer": "aetna",
+      "place": "uchealth-anschutz",
+      "scan": "diagnostic",
+      "reason": "all-in rate, not a facility fee",
+      "detail": "Code 77066: the rate 167.88 equals the scan part plus the reading part, so it is not the hospital’s own charge."
+    },
+    {
+      "insurer": "aetna",
+      "place": "uchealth-anschutz",
+      "scan": "ultrasound",
+      "reason": "all-in rate, not a facility fee",
+      "detail": "Code 76642: the rate 89.42 equals the scan part plus the reading part, so it is not the hospital’s own charge."
+    },
+    {
+      "insurer": "aetna",
+      "place": "denver-health",
+      "scan": "screening",
+      "reason": "all-in rate, not a facility fee",
+      "detail": "Code 77067: the rate 232.81 equals the scan part plus the reading part, so it is not the hospital’s own charge."
+    },
+    {
+      "insurer": "aetna",
+      "place": "denver-health",
+      "scan": "diagnostic",
+      "reason": "all-in rate, not a facility fee",
+      "detail": "Code 77066: the rate 287.09 equals the scan part plus the reading part, so it is not the hospital’s own charge."
+    },
+    {
+      "insurer": "aetna",
+      "place": "denver-health",
+      "scan": "ultrasound",
+      "reason": "all-in rate, not a facility fee",
+      "detail": "Code 76642: the rate 152.9 equals the scan part plus the reading part, so it is not the hospital’s own charge."
+    },
+    {
+      "insurer": "aetna",
+      "place": "good-samaritan",
+      "scan": "screening",
+      "reason": "both dollars and a percentage",
+      "detail": "Code 77067: the file gives the rate 413 and also 39 percent of charges, and does not say when each applies."
+    },
+    {
+      "insurer": "aetna",
+      "place": "good-samaritan",
+      "scan": "diagnostic",
+      "reason": "both dollars and a percentage",
+      "detail": "Code 77066: the file gives the rate 413 and also 39 percent of charges, and does not say when each applies."
+    },
+    {
+      "insurer": "aetna",
+      "place": "good-samaritan",
+      "scan": "ultrasound",
+      "reason": "percent",
+      "detail": "The contract pays a percentage of charges, not a dollar price."
+    },
+    {
+      "insurer": "aetna",
+      "place": "st-anthony-north",
+      "scan": "screening",
+      "reason": "both dollars and a percentage",
+      "detail": "Code 77067: the file gives the rate 199 and also 50 percent of charges, and does not say when each applies."
+    },
+    {
+      "insurer": "aetna",
+      "place": "st-anthony-north",
+      "scan": "diagnostic",
+      "reason": "both dollars and a percentage",
+      "detail": "Code 77066: the file gives the rate 199 and also 50 percent of charges, and does not say when each applies."
+    },
+    {
+      "insurer": "aetna",
+      "place": "st-anthony-north",
+      "scan": "ultrasound",
+      "reason": "percent",
+      "detail": "The contract pays a percentage of charges, not a dollar price."
+    },
+    {
+      "insurer": "aetna",
+      "place": "boulder-community-foothills",
+      "scan": "screening",
+      "reason": "all-in rate, not a facility fee",
+      "detail": "Code 77067: the rate 136.15 equals the scan part plus the reading part, so it is not the hospital’s own charge."
+    },
+    {
+      "insurer": "aetna",
+      "place": "boulder-community-foothills",
+      "scan": "diagnostic",
+      "reason": "all-in rate, not a facility fee",
+      "detail": "Code 77066: the rate 167.88 equals the scan part plus the reading part, so it is not the hospital’s own charge."
+    },
+    {
+      "insurer": "aetna",
+      "place": "boulder-community-foothills",
+      "scan": "ultrasound",
+      "reason": "all-in rate, not a facility fee",
+      "detail": "Code 76642: the rate 89.42 equals the scan part plus the reading part, so it is not the hospital’s own charge."
+    },
+    {
+      "insurer": "uhc",
+      "place": "adventhealth-porter",
+      "scan": "screening",
+      "reason": "absent",
+      "detail": "No price for code 77067 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "adventhealth-porter",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "adventhealth-porter",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "uchealth-anschutz",
+      "scan": "screening",
+      "reason": "absent",
+      "detail": "No price for code 77067 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "uchealth-anschutz",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "uchealth-anschutz",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "denver-health",
+      "scan": "screening",
+      "reason": "absent",
+      "detail": "No price for code 77067 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "denver-health",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "denver-health",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "good-samaritan",
+      "scan": "screening",
+      "reason": "absent",
+      "detail": "No price for code 77067 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "good-samaritan",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "good-samaritan",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "st-anthony-north",
+      "scan": "screening",
+      "reason": "absent",
+      "detail": "No price for code 77067 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "st-anthony-north",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "st-anthony-north",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "boulder-community-foothills",
+      "scan": "screening",
+      "reason": "absent",
+      "detail": "No price for code 77067 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "boulder-community-foothills",
+      "scan": "diagnostic",
+      "reason": "absent",
+      "detail": "No price for code 77066 was found for this place."
+    },
+    {
+      "insurer": "uhc",
+      "place": "boulder-community-foothills",
+      "scan": "ultrasound",
+      "reason": "absent",
+      "detail": "No price for code 76642 was found for this place."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "health-images-diamond-hill",
+      "scan": "screening",
+      "reason": "billing class not read",
+      "detail": "Code 77067: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "health-images-diamond-hill",
+      "scan": "diagnostic",
+      "reason": "billing class not read",
+      "detail": "Code 77066: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "health-images-diamond-hill",
+      "scan": "ultrasound",
+      "reason": "billing class not read",
+      "detail": "Code 76642: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "health-images-south-potomac",
+      "scan": "screening",
+      "reason": "billing class not read",
+      "detail": "Code 77067: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "health-images-south-potomac",
+      "scan": "diagnostic",
+      "reason": "billing class not read",
+      "detail": "Code 77066: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "health-images-south-potomac",
+      "scan": "ultrasound",
+      "reason": "billing class not read",
+      "detail": "Code 76642: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "health-images-denver-tech-center",
+      "scan": "screening",
+      "reason": "billing class not read",
+      "detail": "Code 77067: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "health-images-denver-tech-center",
+      "scan": "diagnostic",
+      "reason": "billing class not read",
+      "detail": "Code 77066: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "health-images-denver-tech-center",
+      "scan": "ultrasound",
+      "reason": "billing class not read",
+      "detail": "Code 76642: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "health-images-northfield",
+      "scan": "screening",
+      "reason": "billing class not read",
+      "detail": "Code 77067: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "health-images-northfield",
+      "scan": "diagnostic",
+      "reason": "billing class not read",
+      "detail": "Code 77066: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "health-images-northfield",
+      "scan": "ultrasound",
+      "reason": "billing class not read",
+      "detail": "Code 76642: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "womens-imaging-lakewood",
+      "scan": "screening",
+      "reason": "billing class not read",
+      "detail": "Code 77067: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "womens-imaging-lakewood",
+      "scan": "diagnostic",
+      "reason": "billing class not read",
+      "detail": "Code 77066: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "womens-imaging-lakewood",
+      "scan": "ultrasound",
+      "reason": "billing class not read",
+      "detail": "Code 76642: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "invision-sally-jobe-dtc",
+      "scan": "screening",
+      "reason": "billing class not read",
+      "detail": "Code 77067: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "invision-sally-jobe-dtc",
+      "scan": "diagnostic",
+      "reason": "billing class not read",
+      "detail": "Code 77066: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "invision-sally-jobe-dtc",
+      "scan": "ultrasound",
+      "reason": "billing class not read",
+      "detail": "Code 76642: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "touchstone-wheat-ridge",
+      "scan": "screening",
+      "reason": "percent",
+      "detail": "Code 77067: the file gives only a percentage, not a dollar price."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "touchstone-wheat-ridge",
+      "scan": "diagnostic",
+      "reason": "percent",
+      "detail": "Code 77066: the file gives only a percentage, not a dollar price."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "touchstone-wheat-ridge",
+      "scan": "ultrasound",
+      "reason": "percent",
+      "detail": "Code 76642: the file gives only a percentage, not a dollar price."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "adventhealth-porter",
+      "scan": "screening",
+      "reason": "percent",
+      "detail": "Code 77067: the file gives only a percentage, not a dollar price."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "adventhealth-porter",
+      "scan": "diagnostic",
+      "reason": "percent",
+      "detail": "Code 77066: the file gives only a percentage, not a dollar price."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "adventhealth-porter",
+      "scan": "ultrasound",
+      "reason": "percent",
+      "detail": "Code 76642: the file gives only a percentage, not a dollar price."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "uchealth-anschutz",
+      "scan": "screening",
+      "reason": "billing class not read",
+      "detail": "Code 77067: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "uchealth-anschutz",
+      "scan": "diagnostic",
+      "reason": "billing class not read",
+      "detail": "Code 77066: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "uchealth-anschutz",
+      "scan": "ultrasound",
+      "reason": "billing class not read",
+      "detail": "Code 76642: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "denver-health",
+      "scan": "screening",
+      "reason": "billing class not read",
+      "detail": "Code 77067: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "denver-health",
+      "scan": "diagnostic",
+      "reason": "billing class not read",
+      "detail": "Code 77066: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "denver-health",
+      "scan": "ultrasound",
+      "reason": "billing class not read",
+      "detail": "Code 76642: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "good-samaritan",
+      "scan": "screening",
+      "reason": "percent",
+      "detail": "Code 77067: the file gives only a percentage, not a dollar price."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "good-samaritan",
+      "scan": "diagnostic",
+      "reason": "percent",
+      "detail": "Code 77066: the file gives only a percentage, not a dollar price."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "good-samaritan",
+      "scan": "ultrasound",
+      "reason": "percent",
+      "detail": "Code 76642: the file gives only a percentage, not a dollar price."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "st-anthony-north",
+      "scan": "screening",
+      "reason": "billing class not read",
+      "detail": "Code 77067: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "st-anthony-north",
+      "scan": "diagnostic",
+      "reason": "billing class not read",
+      "detail": "Code 77066: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "st-anthony-north",
+      "scan": "ultrasound",
+      "reason": "billing class not read",
+      "detail": "Code 76642: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "boulder-community-foothills",
+      "scan": "screening",
+      "reason": "billing class not read",
+      "detail": "Code 77067: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "boulder-community-foothills",
+      "scan": "diagnostic",
+      "reason": "billing class not read",
+      "detail": "Code 77066: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    },
+    {
+      "insurer": "kaiser",
+      "place": "boulder-community-foothills",
+      "scan": "ultrasound",
+      "reason": "billing class not read",
+      "detail": "Code 76642: the file gives its rates under the billing class \"both\", which this tool does not read, and they have not been confirmed for Kaiser Permanente’s Denver–Boulder network."
+    }
+  ],
+  "skipped": []
+}

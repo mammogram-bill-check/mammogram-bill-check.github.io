@@ -1,0 +1,15 @@
+[
+  { "id": "health-images-diamond-hill", "name": "Health Images at Diamond Hill", "address": "2490 W 26th Ave, Suites 50A and 55A, Denver, CO 80211", "kind": "centre", "npis": ["1376941526"] },
+  { "id": "health-images-south-potomac", "name": "Health Images at South Potomac", "address": "1300 S Potomac St, Suite 104, Aurora, CO 80012", "kind": "centre", "npis": ["1649455536"] },
+  { "id": "health-images-denver-tech-center", "name": "Health Images Denver Tech Center", "address": "8755 E Orchard Rd, Suite 604, Greenwood Village, CO 80111", "kind": "centre", "npis": ["1548979354"] },
+  { "id": "health-images-northfield", "name": "Health Images at Northfield", "address": "8560 Northfield Blvd, Suite 1925, Denver, CO 80238", "kind": "centre", "npis": ["1942945779"] },
+  { "id": "womens-imaging-lakewood", "name": "Women’s Imaging Lakewood", "address": "11700 W 2nd Pl, Suite 100, Lakewood, CO 80228", "kind": "centre", "npis": ["1417689142"] },
+  { "id": "invision-sally-jobe-dtc", "name": "Invision Sally Jobe DTC – Breast Services", "address": "8200 E Belleview Ave, Suite 200E, Greenwood Village, CO 80111", "kind": "centre", "npis": ["1336188234"] },
+  { "id": "touchstone-wheat-ridge", "name": "Touchstone Imaging Mammography and Bone Density", "address": "7615 W 38th Ave, Suite B107, Wheat Ridge, CO 80033", "kind": "centre", "npis": ["1700283496"] },
+  { "id": "adventhealth-porter", "name": "AdventHealth Breast Care Center Porter", "address": "2555 S Downing St, Suite 160, Denver, CO 80210", "kind": "hospital", "npis": ["1801800594"] },
+  { "id": "uchealth-anschutz", "name": "UCHealth Diane O’Connor Thompson Breast Center", "address": "1635 Aurora Ct, 3rd floor, Aurora, CO 80045", "kind": "hospital", "npis": ["1477531580"] },
+  { "id": "denver-health", "name": "Denver Health", "address": "660 N Bannock St, Denver, CO 80204", "kind": "hospital", "npis": ["1689624686"] },
+  { "id": "good-samaritan", "name": "Good Samaritan Hospital Breast Care Center", "address": "200 Exempla Cir, Lafayette, CO 80026", "kind": "hospital", "npis": ["1407845035"] },
+  { "id": "st-anthony-north", "name": "St. Anthony North Hospital Breast Care Center", "address": "14300 Orchard Pkwy, Westminster, CO 80023", "kind": "hospital", "npis": ["1619985942"] },
+  { "id": "boulder-community-foothills", "name": "Boulder Community Health Foothills Hospital", "address": "4747 Arapahoe Ave, Boulder, CO 80303", "kind": "hospital", "npis": ["1821074196"] }
+]

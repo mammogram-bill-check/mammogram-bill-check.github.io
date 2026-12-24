@@ -1,0 +1,51 @@
+[
+  {
+    "insurer": "aetna",
+    "place": "touchstone-wheat-ridge",
+    "scan": "screening",
+    "reason": "The file gives this place two full sets of rates and nothing to tell them apart.",
+    "detail": "77067 = 151.53 and 399.24; 77063 = 61.21 and 160.68 (provider group 1873085)."
+  },
+  {
+    "insurer": "aetna",
+    "place": "adventhealth-porter",
+    "scan": "diagnostic",
+    "reason": "The file gives this hospital the same flat rate for every kind of mammogram and for the 3D add-on, and does not list a 3D add-on for this scan, so calling the price “without 3D” would suggest an extra charge that is not known.",
+    "detail": "77066 = 201.00, the same as 77067 and 77063 (provider group 1597060). There is no G0279 rate."
+  },
+  {
+    "insurer": "cigna",
+    "place": "adventhealth-porter",
+    "scan": "diagnostic",
+    "reason": "The file gives this hospital the same flat rate for a diagnostic mammogram as for a screening one, so it may not be the real price of the longer scan.",
+    "detail": "77066 = 206.00, the same as 77067 (provider group 100010868). There is no G0279 rate."
+  },
+  {
+    "insurer": "cigna",
+    "place": "adventhealth-porter",
+    "scan": "ultrasound",
+    "reason": "The file gives this rate to unrelated scans too, and gives ultrasound a rate about twice as high under another billing code, so it may be half the real price.",
+    "detail": "76642 = 124.00, the same as a brain MRI and a head CT. Revenue code 0402, for ultrasound, has 255.00."
+  },
+  {
+    "insurer": "cigna",
+    "place": "st-anthony-north",
+    "scan": "screening",
+    "reason": "The file gives this hospital one flat rate for a screening and a diagnostic mammogram, so it may not be the real price of either.",
+    "detail": "77067 = 213.00, the same as 77066. There is no 77063 rate."
+  },
+  {
+    "insurer": "cigna",
+    "place": "st-anthony-north",
+    "scan": "diagnostic",
+    "reason": "The file gives this hospital one flat rate for a screening and a diagnostic mammogram, so it may not be the real price of either.",
+    "detail": "77066 = 213.00, the same as 77067. There is no G0279 rate."
+  },
+  {
+    "insurer": "cigna",
+    "place": "st-anthony-north",
+    "scan": "ultrasound",
+    "reason": "The file gives this rate to unrelated scans too, and gives ultrasound a rate about twice as high under another billing code, so it may be half the real price.",
+    "detail": "76642 = 127.00, the same as a brain MRI and a head CT. Revenue code 0402, for ultrasound, has 265.00."
+  }
+]

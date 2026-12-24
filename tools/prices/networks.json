@@ -1,0 +1,131 @@
+[
+  {
+    "id": "anthem",
+    "name": "Anthem",
+    "network": "PPO",
+    "files": [
+      {
+        "id": "anthem-co-ppo",
+        "title": "Anthem Colorado in-network rates, CO_COPPMED0000",
+        "url": "https://antm-pt-prod-dataz-nogbd-nophi-us-east1.s3.amazonaws.com/anthem/CO_COPPMED0000.json.gz",
+        "kind": "insurer",
+        "networkLabel": "CO PPO"
+      },
+      {
+        "id": "uch-own",
+        "title": "University of Colorado Hospital Authority, standard charges",
+        "url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8086/841179794_university-of-colorado-hospital-authority_standardcharges.csv",
+        "page": "https://www.uchealth.org/billing-and-pricing/shoppable-services-and-all-services-price-lists/",
+        "kind": "hospital",
+        "for": [
+          "uchealth-anschutz"
+        ]
+      },
+      {
+        "id": "denver-health-own",
+        "title": "Denver Health and Hospital Authority, standard charges",
+        "url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7840/841343242_denver-health-and-hospital-authority_standardcharges.csv",
+        "page": "https://www.denverhealth.org/patients-visitors/billing-insurance/price-transparency",
+        "kind": "hospital",
+        "for": [
+          "denver-health"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cigna",
+    "name": "Cigna",
+    "network": "Open Access Plus",
+    "note": "As of December 24, 2026, Cigna and HCA HealthONE had not agreed on a new contract. Cigna has told members that eight HCA HealthONE hospitals, and the providers tied to them, could leave its network on January 1, 2027. None of those hospitals is in this table. Before you book a visit for 2027, ask Cigna whether the place will still be in your network.",
+    "files": [
+      {
+        "id": "cigna-co-oap",
+        "title": "Cigna Colorado in-network rates, National OAP",
+        "url": "https://www.cigna.com/legal/compliance/machine-readable-files",
+        "page": "https://www.cigna.com/legal/compliance/machine-readable-files",
+        "kind": "insurer",
+        "fileName": "2026-07-01_CO_cigna-health-life-insurance-company_national-oap_in-network-rates.json.gz"
+      },
+      {
+        "id": "uch-own",
+        "title": "University of Colorado Hospital Authority, standard charges",
+        "url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8086/841179794_university-of-colorado-hospital-authority_standardcharges.csv",
+        "page": "https://www.uchealth.org/billing-and-pricing/shoppable-services-and-all-services-price-lists/",
+        "kind": "hospital",
+        "for": [
+          "uchealth-anschutz"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aetna",
+    "name": "Aetna",
+    "network": "Choice POS II",
+    "files": [
+      {
+        "id": "aetna-cpii-h0",
+        "title": "Aetna Choice POS II in-network rates, pl-h0",
+        "url": "https://mrf.healthsparq.com/aetnacvs-egress.nophi.kyruushsq.com/prd/mrf/AETNACVS_I/ALICSI/2026-12-05/inNetworkRates/2026-12-05_pl-h0-tr25_Aetna-Life-Insurance-Company.json.gz",
+        "kind": "insurer"
+      },
+      {
+        "id": "aetna-cpii-3f8",
+        "title": "Aetna Choice POS II in-network rates, pl-3f8",
+        "url": "https://mrf.healthsparq.com/aetnacvs-egress.nophi.kyruushsq.com/prd/mrf/AETNACVS_I/ALICSI/2026-12-05/inNetworkRates/2026-12-05_pl-3f8-tr25_Aetna-Life-Insurance-Company.json.gz",
+        "kind": "insurer"
+      },
+      {
+        "id": "denver-health-own",
+        "title": "Denver Health and Hospital Authority, standard charges",
+        "url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7840/841343242_denver-health-and-hospital-authority_standardcharges.csv",
+        "page": "https://www.denverhealth.org/patients-visitors/billing-insurance/price-transparency",
+        "kind": "hospital",
+        "for": [
+          "denver-health"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uhc",
+    "name": "UnitedHealthcare",
+    "network": "Choice Plus",
+    "files": [
+      {
+        "id": "uhc-choice-plus",
+        "title": "UnitedHealthcare Choice Plus in-network rates",
+        "url": "https://transparency-in-coverage.uhc.com/api/v1/uhc/blobs/download/2026-12-01/2026-12-01_United-HealthCare-Services--Inc-_Third-Party-Administrator_Choice-Plus_8_in-network-rates.json.gz",
+        "page": "https://transparency-in-coverage.uhc.com/",
+        "kind": "insurer"
+      }
+    ]
+  },
+  {
+    "id": "kaiser",
+    "name": "Kaiser Permanente",
+    "network": "HMO",
+    "localNetwork": "Denver–Boulder",
+    "note": "Kaiser usually sends its members to its own clinics. These are the prices Kaiser has agreed with other places, which apply when Kaiser sends you to one of them. Ask Kaiser where you can be seen before you choose.",
+    "files": [
+      {
+        "id": "kaiser-co-commercial",
+        "title": "Kaiser Foundation Health Plan of Colorado, commercial in-network rates",
+        "url": "https://healthy.kaiserpermanente.org/pricing/innetwork/co/2026-12-01_KFHP_CO-COMMERCIAL_in-network-rates.zip",
+        "page": "https://healthy.kaiserpermanente.org/front-door/machine-readable",
+        "kind": "insurer"
+      },
+      {
+        "id": "uch-own",
+        "title": "University of Colorado Hospital Authority, standard charges",
+        "url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8086/841179794_university-of-colorado-hospital-authority_standardcharges.csv",
+        "page": "https://www.uchealth.org/billing-and-pricing/shoppable-services-and-all-services-price-lists/",
+        "kind": "hospital",
+        "for": [
+          "uchealth-anschutz"
+        ]
+      }
+    ]
+  }
+]

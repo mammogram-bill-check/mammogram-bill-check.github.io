@@ -1,0 +1,4 @@
+[
+  { "id": "centre", "name": "Made-up Imaging", "address": "1 Example St, Denver, CO 80218", "kind": "centre", "npis": ["1111111111"] },
+  { "id": "hospital", "name": "Made-up Hospital", "address": "2 Example St, Aurora, CO 80012", "kind": "hospital", "npis": ["2222222222"] }
+]

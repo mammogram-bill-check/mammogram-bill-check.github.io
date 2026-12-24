@@ -1,0 +1,11 @@
+[
+  { "id": "anthem", "name": "Anthem", "network": "Blue Example PPO", "note": "",
+    "files": [
+      { "id": "anthem-in", "title": "Made-up insurer file", "url": "https://files.example/insurer.json.gz", "kind": "insurer", "for": [] },
+      { "id": "anthem-hosp", "title": "Made-up hospital file", "url": "https://files.example/hospital.csv", "kind": "hospital", "for": ["hospital"] }
+    ] },
+  { "id": "cigna", "name": "Cigna", "network": "LocalPlus", "note": "A made-up note.",
+    "files": [
+      { "id": "cigna-hosp", "title": "Made-up hospital file", "url": "https://files.example/hospital.csv", "kind": "hospital", "for": ["hospital"] }
+    ] }
+]

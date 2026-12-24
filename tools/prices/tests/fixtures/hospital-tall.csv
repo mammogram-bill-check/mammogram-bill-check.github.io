@@ -1,0 +1,16 @@
+hospital_name,last_updated_on,version,hospital_location,type_2_npi
+Made-up Hospital,2026-03-01,2.2.0,Made-up Hospital,2222222222
+description,code|1,code|1|type,code|2,code|2|type,modifiers,setting,billing_class,standard_charge|gross,standard_charge|discounted_cash,payer_name,plan_name,standard_charge|negotiated_dollar,standard_charge|negotiated_percentage,standard_charge|methodology
+Screening mammogram,0403,RC,77067,CPT,,outpatient,facility,900,500,Anthem Blue Cross,Blue Example PPO,300,,case rate
+Screening mammogram,0403,RC,77067,CPT,,outpatient,facility,900,500,Anthem Blue Cross,Other HMO,301,,case rate
+Screening mammogram,0403,RC,77067,CPT,,outpatient,facility,900,500,Anthem Blue Cross,Medicare Advantage PPO,302,,case rate
+Screening mammogram,0403,RC,77067,CPT,,outpatient,facility,900,500,Cigna,LocalPlus,303,,case rate
+3D add-on,77063,CPT,,,,both,,"$1,200.00",,Anthem,COMMERCIAL PPO PLANS,"1,000.00",,fee schedule
+Diagnostic,77066,CPT,,,,outpatient,,204,,,,,,
+Diagnostic,77066,CPT,,,,outpatient,,204,,Anthem,Blue Example PPO,,45,percent of total billed charges
+Ultrasound,76642,CPT,,,,outpatient,,350,,Anthem,Blue Example PPO,99,,per diem
+Diagnostic,77065,CPT,,,,inpatient,,400,,Anthem,Blue Example PPO,200,,case rate
+Diagnostic read,77065,CPT,,,26,outpatient,,80,,Anthem,Blue Example PPO,70,,case rate
+Diagnostic read,77065,CPT,,,,outpatient,professional,81,,Anthem,Blue Example PPO,71,,case rate
+Room charge,77067,CDM,,,,outpatient,,12,,Anthem,Blue Example PPO,11,,case rate
+Other,99999,CPT,,,,outpatient,,50,,Anthem,Blue Example PPO,40,,case rate

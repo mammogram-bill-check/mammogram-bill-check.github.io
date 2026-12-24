@@ -1,0 +1,4 @@
+hospital_name,last_updated_on,version
+Made-up Hospital,2026-03-01,2.2.0
+description,code|1,code|1|type,setting,standard_charge|gross,standard_charge|Anthem|Blue Example PPO|negotiated_dollar,standard_charge|Anthem|Blue Example PPO|methodology
+Screening mammogram,77067,CPT,outpatient,900,300,case rate
